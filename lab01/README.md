@@ -4,7 +4,7 @@
 - **Section:** 9409-AY226
 - **Python version (Part 1):** `3.12.10`
 - **Repository link (Part 2):** https://github.com/BobsonBagayas/daa-lab-bagayas
-- **Online judge platform & username (Part 3):** *(fill in after creating your HackerRank account and saving `lab01/judge.png`)*
+- **Online judge platform & username (Part 3):** HackerRank — `Bobson Bagayas`
 
 ---
 
@@ -93,7 +93,7 @@ def find_largest_ai(numbers):
 ## Reflection
 
 1. **Which part of today's lab was the hardest? What did you do when you got stuck?**
-   > Setting up GitHub and updating `low`/`high` properly in `binary_search`. Tracing on a small list and testing with `assert` helped fix it.
+   > Working on GitHub and updating `low`/`high` properly in `binary_search`. Tracing a small list and testing with `assert` fixed it.
 
 2. **In your own words, why do we count steps instead of only timing our programs?**
    > Timing changes depending on the computer, background apps. Counting steps is a machine-independent which i learn from sir Val and shows how an algorithm scales as it grows.
