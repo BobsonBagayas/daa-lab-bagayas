@@ -22,6 +22,7 @@ def part1_test_setup():
 # Part 4: FindMax - find the bug, fix it, test the edge cases
 # ==========================================
 def find_max_v1(A):
+    """Buggy version: initializes max_val to 0, failing on negative/empty lists."""
     max_val = 0
     for x in A:
         if x > max_val:
@@ -30,6 +31,7 @@ def find_max_v1(A):
 
 
 def find_max(A):
+    """Return the largest item in A; raise ValueError if A is empty (n - 1 comparisons)."""
     if len(A) == 0:
         raise ValueError("find_max() needs at least one item")
     max_val = A[0]
@@ -70,6 +72,7 @@ def part4_run():
 # Part 5: Linear vs. binary search: count the checks
 # ==========================================
 def linear_search(A, key):
+    """Scan A one by one; return (index or -1, checks). Worst case: n checks."""
     checks = 0
     for i in range(len(A)):
         checks += 1
@@ -79,6 +82,7 @@ def linear_search(A, key):
 
 
 def binary_search(A, key):
+    """Halve sorted list A each step; return (index or -1, checks). Worst case: ~log2(n) checks."""
     low, high = 0, len(A) - 1
     checks = 0
     while low <= high:
