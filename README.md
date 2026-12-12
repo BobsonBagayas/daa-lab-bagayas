@@ -2,7 +2,7 @@
 
 - **Name:** Bobson Rob V. Bagayas
 - **Section:** 9409-AY226
-- **Goal for this course:** I hope to learn how to design efficient algorithms, analyze how they scale, and write faster, more reliable code for real-world problems.
+- **Goal for this course:** I hope to learn how to design efficient algorithms.
 
 ## Laboratory Activities
 
