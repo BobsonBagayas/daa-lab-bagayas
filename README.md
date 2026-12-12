@@ -7,3 +7,4 @@
 ## Laboratory Activities
 
 - [Lab 01 — Lab Setup and Your First Algorithms](lab01/)
+- [Lab 02 — Benchmarking Basics: Watching Big-O Happen](lab02/)
