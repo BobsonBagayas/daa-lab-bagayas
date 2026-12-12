@@ -96,4 +96,4 @@ def find_largest_ai(numbers):
    > Setting up GitHub and updating `low`/`high` properly in `binary_search`. Tracing on a small list and testing with `assert` helped fix it.
 
 2. **In your own words, why do we count steps instead of only timing our programs?**
-   > Timing changes depending on the computer, language, and background apps. Counting steps is machine-independent and shows how an algorithm scales as `n` grows.
+   > Timing changes depending on the computer, background apps. Counting steps is a machine-independent which i learn from sir Val and shows how an algorithm scales as it grows.
