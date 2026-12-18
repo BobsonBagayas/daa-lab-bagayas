@@ -8,3 +8,4 @@
 
 - [Lab 01 — Lab Setup and Your First Algorithms](lab01/)
 - [Lab 02 — Benchmarking Basics: Watching Big-O Happen](lab02/)
+- [Lab 03 — Recursion Lab: Counting Calls to Check Recurrences](lab03/)
