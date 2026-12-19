@@ -1,12 +1,10 @@
-# Laboratory Activity No. 3 — Recursion Lab: Counting Calls to Check Recurrences
+# Lab Activity 3 - Recursion Lab
 
-- **Name:** Bobson Rob V. Bagayas
-- **Section:** 9409-AY226
-- **Notebook:** [`lab03_Bagayas.ipynb`](lab03_Bagayas.ipynb)
-- **Chart:** [`fib_calls.png`](fib_calls.png)
+- Name: Bobson Rob V. Bagayas
+- Section: 9409-AY226
+- Notebook: [lab03_Bagayas.ipynb](lab03_Bagayas.ipynb)
+- Chart: [fib_calls.png](fib_calls.png)
 
-## Summary
-
-This lab focused on writing recursive functions, counting their recursive calls and units of work, and verifying recurrences and the Master Theorem using real Python data. One result that matched the lecture closely was Part 4, where `balanced` (`2T(n/2) + n`) did exactly `n * log2(n)` units of work and the doubling ratios for `top_heavy`, `balanced`, and `bottom_heavy` settled at 2.00, ~2.20, and 4.00. What surprised me most was how fast naive Fibonacci blew up—taking 2,692,537 calls (`0.267851 s`) at just `n = 30` compared to only 30 additions (`0.000001 s`) in a loop—and how the short AI-written `total(A)` hid quadratic `Theta(n^2)` copying behind `A[1:]` while also hitting Python's recursion limit of 1,000.
+In this lab we wrote recursive functions, counted their calls and work, and checked the recurrences and Master Theorem from the lecture using actual outputs. The result that matched the lecture best was Part 4, where `balanced` gave the exact `n * log2(n)` counts and the doubling ratios for the three functions settled at 2, a little over 2, and 4. What surprised me was how slow naive Fibonacci got, needing 2,692,537 calls for just `n = 30` while the loop only did 30 additions. I also did not expect the short `total(A)` function to be `O(n^2)` because of `A[1:]` copying the list every call.
 
 ![Naive Fibonacci: lab03](fib_calls.png)
